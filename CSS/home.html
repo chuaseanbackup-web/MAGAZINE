@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>TECH-UA.NET</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#112377;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav-list{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-list a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.nav-list a:hover{
+    color:#dac449;
+}
+
+#logo{
+    font-size:35px;
+    color:#ffd900;
+    font-weight:bold;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;}
+
+/* HEADER SECTION */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:40px;
+    padding:60px 10%;
+}
+
+.header img{
+    width:250px;
+}
+
+.header-text{
+    font-size:20px;
+    text-align:justify;
+    color:#03114d;
+    line-height:1.6;
+}
+
+/* BOTTOM SECTION */
+.bottom{
+    background:#112377;
+    padding:80px 10%;
+    text-align:center;
+    color:white;
+}
+
+.bottom h2{
+    color:#dac449;
+    margin-bottom:40px;
+    font-size:28px;
+}
+
+.image-gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.image-gallery img{
+    width: 400px;
+    height: 250px;
+    border-radius:8px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.4);
+}
+
+.caption{
+    margin-top:15px;
+    font-weight:600;
+    color:#dac449;
+    font-size: 20px;
+}
+
+a {text-decoration: none;}
+
+.image-gallery img {
+    width: 400px;
+    height: 250px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    transition: transform 0.4s ease;
+}
+
+.image-gallery div:hover img {
+    transform: scale(1.08);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <ul class="nav-list">
+        <li><a href="home.html" style="color:#dac449;">Home</a></li>
+        <li><a href="about.html">Editors Note</a></li>
+        <li><a href="services.html">Articles/News</a></li>
+        <li><a href="contact.html">School Life in Digital Age</a></li>
+    </ul>
+    <div id="logo">TECH-UA.NET</div>
+</nav>
+
+<section class="header">
+    <img src="https://i.ibb.co/3mrL8KSM/Untitled-design.png" alt="AI Logo">
+
+    <div class="header-text">
+        <p class="p1" style="top: 100px; left: 280px;"> <b> Artificial Intelligence (AI) </b> refers to the simulation of human intelligence processes by machines, especially computer systems. AI technologies include machine learning, natural language processing, computer vision, and robotics. These technologies enable machines to perform tasks that typically require human intelligence, such as <b> learning, reasoning, problem-solving, and decision-making </b> <br><br> <b> Artificial intelligence </b> is a <b> rapidly evolving </b> field that has transformed numerous industries and sectors. Education is no exception to this transformation. As AI technologies continue to advance, they have increasingly found applications in the realm of education. <br><br> AI technologies are employed to <b> enhance various aspects of education</b>, such as <b> instructional delivery, assessment, student support, and administrative tasks</b>. The use of AI in education has evolved from basic applications to sophisticated systems capable of providing personalized learning experiences and data-driven insights. </p>
+        <br>
+        <p>
+    Artificial Intelligence is a <b>fast-growing</b> field that is reshaping multiple industries, especially education.  
+    It helps improve <b>teaching methods, student assessment, support services, and administrative processes</b>.  
+    Today, advanced AI systems can deliver personalized learning experiences and offer insights based on data to enhance decision-making.
+</p>
+    </div>
+</section>
+
+<section class="bottom">
+    <h2>
+        "Empowering educators and learners with daily insights into how Artificial Intelligence
+        is transforming the future of education."
+    </h2>
+
+    <h2 style="font-size: 40px;font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; text-align:left; margin-bottom:10px;color: white;">
+        ABOUT ARTIFICIAL INTELLIGENCE <hr>
+    </h2>
+
+    <br>
+
+    <div class="image-gallery">
+
+    <div>
+        <a href="https://www.cartooningforpeace.org/en/editos/artificial-intelligence-a-revolution/">
+            <img src="https://www.cartooningforpeace.org/wp-content/uploads/2024/05/10-Hall-Etats-Unis-Cartooning-for-Peace-e1715095699360.jpg" alt="AI Revolution">
+        <div class="caption">Artificial Intelligence: a (r)evolution?</div>
+        </a>
+    </div>
+
+    <div>
+        <a href="https://asianews.network/ai-in-classrooms-philippine-education-department-issues-responsible-use-guidelines/">
+        <img src="https://asianews.network/wp-content/uploads/bfi_thumb/d-7nh084pwkhdkdfqgj2p7fiev059oz0qihlmoue487cw.avif" alt="AI in Schools">
+        <div class="caption">AI Integration in Modern Classrooms</div>
+        </a>
+    </div>
+
+    <div>
+        <a href="https://mb.com.ph/2026/02/28/ai-is-a-tool-not-a-teacher-deped-introduces-guidelines-on-the-use-of-ai-in-education">
+        <img src="https://mb.com.ph/manilabulletin/uploads/images/2026/02/27/82431.webp" alt="AI Future Education">
+        <div class="caption">The Future of Education Powered by AI</div>
+        </a>
+    </div>
+
+</div>
+</section>
+
+</body>
+</html>
